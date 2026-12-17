@@ -20,6 +20,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 ## Wallets
 
 - [Garner Wallet](https://github.com/Letdown2491/garner-wallet) - Community Android wallet for Scruple (`XSL`) that works without running a full node. Your phone works out which payments are yours, so servers aren't told your addresses. Built on [Electuary](https://electuary.xyz). Early release, unaudited ([APK](https://github.com/Letdown2491/garner-wallet/releases/latest)).
+- [Garner Wallet for browsers](https://github.com/Letdown2491/garner-extension) - Community browser extension wallet for Scruple (`XSL`), for Chrome and Firefox. Garner Wallet's sibling, with the same privacy: servers aren't told your addresses. Built on [Electuary](https://electuary.xyz). Early release, unaudited ([download](https://github.com/Letdown2491/garner-extension/releases/latest)).
 - [Scruple Android](https://github.com/scruple-money/scruple-android) - Official non-custodial Android HD wallet, RandomX mobile miner, and JSON-RPC node manager.
 - [Scruple Core GUI & CLI](https://github.com/scruple-money/scruple) - Official desktop GUI and CLI wallet bundled with the full node.
 
@@ -57,7 +58,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 ## Servers and Libraries
 
-- [Electuary](https://electuary.xyz) - Electrum-style server with Rust and Kotlin client libraries for building apps on Scruple (`XSL`) without running a full node. Unlike Electrum, the server isn't told which addresses you're interested in. Early release, unaudited ([GitHub](https://github.com/Letdown2491/electuary)).
+- [Electuary](https://electuary.xyz) - Electrum-style server with Rust, Kotlin and JavaScript client libraries for building apps on Scruple (`XSL`) without running a full node. Unlike Electrum, the server isn't told which addresses you're interested in. Early release, unaudited ([GitHub](https://github.com/Letdown2491/electuary)).
 
 ## Self-Hosted Packages
 
